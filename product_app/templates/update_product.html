@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Product</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <div class="card shadow p-4">
+
+        <h3 class="text-center mb-4">Update Product</h3>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <input name="p_name" value="{{ product.p_name }}" class="form-control mb-2">
+            <input name="p_type" value="{{ product.p_type }}" class="form-control mb-2">
+            <input name="p_price" value="{{ product.p_price }}" class="form-control mb-2">
+            <input name="p_quantity" value="{{ product.p_quantity }}" class="form-control mb-3">
+
+            <button class="btn btn-success w-100">Update Product</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

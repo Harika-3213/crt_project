@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Product</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/">Product App</a>
+    <a class="btn btn-outline-light" href="/view/">View Products</a>
+  </div>
+</nav>
+
+<div class="container mt-5">
+
+    <div class="card shadow p-4">
+
+        <h2 class="text-center mb-4">Add Product</h2>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <input name="p_name" class="form-control mb-2" placeholder="Name">
+            <input name="p_type" class="form-control mb-2" placeholder="Type">
+            <input name="p_price" type="number" class="form-control mb-2" placeholder="Price">
+            <input name="p_quantity" type="number" class="form-control mb-3" placeholder="Quantity">
+
+            <button class="btn btn-primary w-100">Add Product</button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
